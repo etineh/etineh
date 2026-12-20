@@ -4,7 +4,7 @@
 
 - 🌱 I focus mainly on **Mobile Apps**
 
-- 📝 I'm the Founding CEO of <b>Penpus (Campus App)</b> - founded 2026 after building in public on LinkedIn. Check it our here [penpus.com](penpus.com)
+- 📝 I'm the Founding CEO of <b>Penpus (Campus App)</b> - founded 2026 after building in public on LinkedIn. Check it out here [penpus.com](penpus.com)
 
 - 💬 Ask me about: <br> **Kotlin, Java, Dart, Swift (basic), Android SDK, Jetpack Compose, KMP, Room, SQL, Spring Boot, Node.js, RESTful APIs, GitHub Actions, Firebase (Auth, Firestore, FCM, Realtime DB), MongoDB, Retrofit, Clean Architecture, Mobile Security, CI/CD, JUnit, Agile, Docker (basic), AWS.**
 
