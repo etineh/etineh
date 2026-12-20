@@ -4,9 +4,9 @@
 
 - 🌱 I focus mainly on **Mobile Apps**
 
-- 📝  <b>I'm the Founding CEO of Penpus - founded 2026 after building in public on LinkedIn </b> [penpus.com](penpus.com)
+- 📝 I'm the Founding CEO of <b>Penpus (Campus App)</b> - founded 2026 after building in public on LinkedIn. Check it our here [penpus.com](penpus.com)
 
-- 💬 <b>Ask me about<b>: <br> **Kotlin, Java, Dart, Swift (basic), Android SDK, Jetpack Compose, KMP, Room, SQL, Spring Boot, Node.js, RESTful APIs, GitHub Actions, Firebase (Auth, Firestore, FCM, Realtime DB), MongoDB, Retrofit, Clean Architecture, Mobile Security, CI/CD, JUnit, Agile, Docker (basic), AWS.**
+- 💬 Ask me about: <br> **Kotlin, Java, Dart, Swift (basic), Android SDK, Jetpack Compose, KMP, Room, SQL, Spring Boot, Node.js, RESTful APIs, GitHub Actions, Firebase (Auth, Firestore, FCM, Realtime DB), MongoDB, Retrofit, Clean Architecture, Mobile Security, CI/CD, JUnit, Agile, Docker (basic), AWS.**
 
 - 📫 How to reach me <br> I am open for collaboration, team work and jobs. You can reach me on  **etine4real@gmail.com**
 
