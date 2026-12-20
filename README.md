@@ -4,7 +4,7 @@
 
 - 🌱 I focus mainly on **Mobile Apps**
 
-- 📝 I'm the Founding CEO of <b>Penpus (Campus App)</b> - founded 2026 after building in public on LinkedIn. Check it out here [penpus.com](penpus.com)
+- 📝 I'm the Founding CEO of <b>Penpus (Campus App)</b> - founded 2026 after building in public on LinkedIn. Check it out here <a href="https://penpus.com" target="blank"></a>
 
 - 💬 Ask me about: <br> **Kotlin, Java, Dart, Swift (basic), Android SDK, Jetpack Compose, KMP, Room, SQL, Spring Boot, Node.js, RESTful APIs, GitHub Actions, Firebase (Auth, Firestore, FCM, Realtime DB), MongoDB, Retrofit, Clean Architecture, Mobile Security, CI/CD, JUnit, Agile, Docker (basic), AWS.**
 
@@ -21,7 +21,7 @@
 <a href="https://www.linkedin.com/in/godstime-delord-76161a11b" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="godstime-etineh" height="30" width="40" /></a>
 <a href="https://codesandbox.com/etineh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="etineh" height="30" width="40" /></a>
 <a href="https://medium.com/@etine4real" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@etine4real" height="30" width="40" /></a>
-<a href="https://www.youtube.com/c/mr etineh" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="mr etineh" height="30" width="40" /></a>
+<a href="https://www.youtube.com/c/godstimedelord" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="mr etineh" height="30" width="40" /></a>
 <a href="https://www.hackerrank.com/etine4real" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="etine4real" height="30" width="40" /></a>
 </p>
 
